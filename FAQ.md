@@ -6,4 +6,4 @@
      
      2D map should update immediately.
      
-<img width="50%" height="50%" alt="Screenshot 2025-08-07 at 7 32 39 PM" src="https://github.com/user-attachments/assets/3f925422-1278-4ee0-a427-398891c57d2d" />
+<img width="80%" height="80%" alt="Screenshot 2025-08-07 at 7 32 39 PM" src="https://github.com/user-attachments/assets/3f925422-1278-4ee0-a427-398891c57d2d" />
