@@ -23,5 +23,12 @@ laying
 
 
 
+* Q: How do I make the map take more real estate?  
+  A: The left side column can be resized. Move your mouse so that the pointer changes to resize. Drag until desired visibility.
+
+![DragColumn](https://github.com/user-attachments/assets/f9159c94-edb3-404b-9a95-246c36225118)
+
+![DragClose](https://github.com/user-attachments/assets/76bb61c6-804b-4f5f-a8cb-73d666d29ed1)
+
 
 
