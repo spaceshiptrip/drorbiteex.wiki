@@ -1,8 +1,8 @@
 * Q: How do I turn on station visibility cone?  
   A: You will be able to see the visibility cone on the 2D map.
-     1. Click on the `Orbits` tab located on the left side of UI
-     1. Click on the target button
-     1. Select the spacecraft and make sure it is checked
+  1. Click on the `Orbits` tab located on the left side of UI
+  1. Click on the target button
+  1. Select the spacecraft and make sure it is checked
      
      2D map should update immediately.
      
