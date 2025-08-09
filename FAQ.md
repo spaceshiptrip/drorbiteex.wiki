@@ -1,6 +1,6 @@
 * Q: What do the colors mean?  
   A: magenta stations are NASA, green stations are ISRO, blue stations are LBM stations in India
-<img width="1434" height="796" alt="Screenshot 2025-08-09 at 12 33 43 AM" src="https://github.com/user-attachments/assets/b1057236-938a-401e-8fc7-2d1fc20adeda" />
+<img width="80%" height="80%" alt="Screenshot 2025-08-09 at 12 33 43 AM" src="https://github.com/user-attachments/assets/b1057236-938a-401e-8fc7-2d1fc20adeda" />
 
 
 
