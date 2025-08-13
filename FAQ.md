@@ -5,17 +5,17 @@
          ```  
              tar -xvzf nisar-orbiterviewer.tgz  
          ```  
-  
+
        - Change directory to the software:  
          ```  
              cd nisar-orbitviewer  
          ```  
-  
+
        - Run the start script:  
          ```  
              ./start.sh  
          ```  
-  
+
        - Follow instructional video sent by developer for view configuration.  
 
 ---- 
