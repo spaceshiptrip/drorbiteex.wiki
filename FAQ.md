@@ -2,17 +2,17 @@
   A: Quick start (M-mac):  
        - Download build from developer. 
        - Unpack compressed file:  
-         ```
-             tar -xvzf nisar-orbiterviewer.tgz
-         ```
+         ```  
+             tar -xvzf nisar-orbiterviewer.tgz  
+         ```  
        - Change directory to the software:  
-         ```
-             cd nisar-orbitviewer
-         ```       
+         ```  
+             cd nisar-orbitviewer  
+         ```  
        - Run the start script:  
-         ```
-             ./start.sh
-         ```
+         ```  
+             ./start.sh  
+         ```  
        - Follow instructional video sent by developer for view configuration.  
 
 * Q: What do the colors mean?  
