@@ -2,9 +2,9 @@
   A: Quick start (M-mac):  
        - Download build from developer. 
        - Unpack compressed file:  
-         ```  
-             tar -xvzf nisar-orbiterviewer.tgz  
          ```
+             tar -xvzf nisar-orbiterviewer.tgz  
+         ```        
 
        - Change directory to the software:  
          ```  
