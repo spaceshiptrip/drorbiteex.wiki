@@ -1,19 +1,19 @@
 * Q: How do I install?  
-  A: Quick start (M-mac):
-       - Download build from developer
-       - Unpack compressed file:
+  A: Quick start (M-mac):  
+       - Download build from developer. 
+       - Unpack compressed file:  
          ```
              tar -xvzf nisar-orbiterviewer.tgz
          ```
-       - Change directory to the software:
+       - Change directory to the software:  
          ```
              cd nisar-orbitviewer
          ```       
-       - Run the start script:
+       - Run the start script:  
          ```
              ./start.sh
          ```
-       - Follow instructional video sent by developer for view configuration.
+       - Follow instructional video sent by developer for view configuration.  
 
 * Q: What do the colors mean?  
   A: magenta stations are NASA, green stations are ISRO, blue stations are LBM stations in India
