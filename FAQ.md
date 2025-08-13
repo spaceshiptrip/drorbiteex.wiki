@@ -25,6 +25,7 @@
 <img width="80%" height="80%" alt="Screenshot 2025-08-09 at 12 33 43 AM" src="https://github.com/user-attachments/assets/b1057236-938a-401e-8fc7-2d1fc20adeda" />
 
 
+---- 
 
 * Q: How do I turn on station visibility cone?  
   A: You will be able to see the visibility cone on the 2D map.
@@ -35,6 +36,8 @@
      2D map should update immediately.
      
 <img width="80%" height="80%" alt="Screenshot 2025-08-07 at 7 32 39 PM" src="https://github.com/user-attachments/assets/3f925422-1278-4ee0-a427-398891c57d2d" />
+
+----
 
 
 * Q: How do I get the spacecraft to animate?  
@@ -49,7 +52,7 @@
 <img width="80%" height="80%" alt="Screenshot 2025-08-07 at 8 21 15 PM" src="https://github.com/user-attachments/assets/f8ace23c-8ecc-46fd-9e49-2664cfd66183" />
 laying
 
-
+----
 
 * Q: How do I make the map take more real estate?  
   A: The left side column can be resized. Move your mouse so that the pointer changes to resize. Drag until desired visibility.
